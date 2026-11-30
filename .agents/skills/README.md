@@ -36,6 +36,10 @@
 
 [跨团队事项推进与领导力培养](frontend-leadership/frontend-leader/references/cross-team-progress-and-leadership.md)：围绕目标完成时间倒排、授权与升级闭环，并通过真实事项培养推进人；方案效果待试运行验证。
 
+### 团队与个人价值
+
+[AI 参与研发时的团队与个人价值](frontend-leadership/frontend-leader/references/team-and-personal-value.md)：围绕业务、体验、工程效率和质量建立价值证据，规划不同角色的责任机会、AI 效果验证和季度实践；方案与效果需结合实际验证。
+
 ### 职级标准与评审资料
 
 | 文档 | 入口 | 适用场景 |

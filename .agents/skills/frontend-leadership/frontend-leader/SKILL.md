@@ -50,6 +50,7 @@ metadata:
 - 需要讲矩阵如何按季度经营、横向产能如何受控、子业务线如何任命、冲突如何裁决以及虚拟团队如何退出时，读取 [organization-operating-system.md](references/organization-operating-system.md)。
 - 需要记录个人/团队成长证据、月度复盘和评估依据时，读取 [growth-evidence-and-evaluation.md](references/growth-evidence-and-evaluation.md)。
 - 需要建立价值证据台账、记录结果基线、证据等级、季度汇总和对外表达边界时，读取 [value-evidence-ledger-template.md](references/value-evidence-ledger-template.md)。
+- 需要讨论 AI 参与研发背景下团队与个人价值、角色成长、效果验证和季度实践时，读取 [team-and-personal-value.md](references/team-and-personal-value.md)。
 - 需要把管理实践写成文章、文章系列或分享稿，或整理面向读者的 AI 实践文档与架构图文时，读取 [management-article-writing.md](references/management-article-writing.md)，按文体确定视角，区分 Agent 指令、事实材料与读者正文，并进行多视角审稿。
 - 需要讲需求宣讲时间窗、进度可视化和责任留底时，读取 [delivery-accountability-and-timeboxing.md](references/delivery-accountability-and-timeboxing.md)。
 - 需要以目标完成时间推进跨团队事项，并在真实协作中培养推进人领导力时，读取 [cross-team-progress-and-leadership.md](references/cross-team-progress-and-leadership.md)。
