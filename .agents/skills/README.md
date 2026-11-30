@@ -32,6 +32,10 @@
 | --- | --- | --- |
 | 管理文章写作与降 AI 味 | [management-article-writing.md](frontend-leadership/frontend-leader/references/management-article-writing.md) | 文章、分享稿、AI 实践文档与架构说明；区分 Agent 指令、事实材料与读者正文，清理对话残留，核对图文及实践状态 |
 
+### 跨团队推进与负责人培养
+
+[跨团队事项推进与领导力培养](frontend-leadership/frontend-leader/references/cross-team-progress-and-leadership.md)：围绕目标完成时间倒排、授权与升级闭环，并通过真实事项培养推进人；方案效果待试运行验证。
+
 ### 职级标准与评审资料
 
 | 文档 | 入口 | 适用场景 |

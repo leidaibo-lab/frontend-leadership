@@ -4,7 +4,7 @@ description: "前端团队负责人管理规划与实施方案。用于围绕从
 metadata:
   pattern: "frontend-leadership/frontend-leader"
   author: "frontend-leadership"
-  version: "0.7.2"
+  version: "0.7.3"
 ---
 
 # 前端 Leader Skill
@@ -52,6 +52,7 @@ metadata:
 - 需要建立价值证据台账、记录结果基线、证据等级、季度汇总和对外表达边界时，读取 [value-evidence-ledger-template.md](references/value-evidence-ledger-template.md)。
 - 需要把管理实践写成文章、文章系列或分享稿，或整理面向读者的 AI 实践文档与架构图文时，读取 [management-article-writing.md](references/management-article-writing.md)，按文体确定视角，区分 Agent 指令、事实材料与读者正文，并进行多视角审稿。
 - 需要讲需求宣讲时间窗、进度可视化和责任留底时，读取 [delivery-accountability-and-timeboxing.md](references/delivery-accountability-and-timeboxing.md)。
+- 需要以目标完成时间推进跨团队事项，并在真实协作中培养推进人领导力时，读取 [cross-team-progress-and-leadership.md](references/cross-team-progress-and-leadership.md)。
 - 需要直接套用近期案例样本来写记录时，读取 [skill-growth-casebook.md](references/skill-growth-casebook.md)。
 - 需要讲AI团队级提效、AI开发闭环和责任边界时，读取 [ai-development-loop.md](references/ai-development-loop.md)，其中包含产研协作配图、前端操作步骤和效果证据边界。
 - 需要讲前端负责人如何在 AI 时代从前端实践成长为产研 AI 协作架构推动者时，读取 [ai-collaboration-leadership-growth.md](references/ai-collaboration-leadership-growth.md)。
