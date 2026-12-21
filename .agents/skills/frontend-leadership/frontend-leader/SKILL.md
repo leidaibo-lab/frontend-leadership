@@ -1,10 +1,10 @@
 ---
 name: "frontend-leadership-frontend-leader"
-description: "前端团队负责人管理规划与实施方案。用于围绕从小团队到大团队的组织扩张、28人前端团队、4个稳定大团队、多子业务线动态扩展、纵横矩阵可经营运行系统、负责人机制、副手梯队、集团化工程底座、AI开发治理闭环，沉淀管理思考、SOP、实施路线图和可复制团队管理方法。"
+description: "前端团队负责人管理规划与实施方案。用于围绕从小团队到大团队的组织扩张、28人前端团队、4个稳定大团队、多子业务线动态扩展、纵横矩阵可经营运行系统、负责人机制、副手梯队、集团化工程底座、AI开发治理闭环、前端团队全栈转型，沉淀管理思考、SOP、实施路线图和可复制团队管理方法。"
 metadata:
   pattern: "frontend-leadership/frontend-leader"
   author: "frontend-leadership"
-  version: "0.7.3"
+  version: "0.7.4"
 ---
 
 # 前端 Leader Skill
@@ -54,6 +54,7 @@ metadata:
 - 需要把管理实践写成文章、文章系列或分享稿，或整理面向读者的 AI 实践文档与架构图文时，读取 [management-article-writing.md](references/management-article-writing.md)，按文体确定视角，区分 Agent 指令、事实材料与读者正文，并进行多视角审稿。
 - 需要讲需求宣讲时间窗、进度可视化和责任留底时，读取 [delivery-accountability-and-timeboxing.md](references/delivery-accountability-and-timeboxing.md)。
 - 需要以目标完成时间推进跨团队事项，并在真实协作中培养推进人领导力时，读取 [cross-team-progress-and-leadership.md](references/cross-team-progress-and-leadership.md)。
+- 讨论 AI 转型中的前端岗位变化、全栈项目试点与留守成员成长时，读取 [AI 转型下的前端团队](references/ai-team-transition.md)。
 - 需要直接套用近期案例样本来写记录时，读取 [skill-growth-casebook.md](references/skill-growth-casebook.md)。
 - 需要讲AI团队级提效、AI开发闭环和责任边界时，读取 [ai-development-loop.md](references/ai-development-loop.md)，其中包含产研协作配图、前端操作步骤和效果证据边界。
 - 需要讲前端负责人如何在 AI 时代从前端实践成长为产研 AI 协作架构推动者时，读取 [ai-collaboration-leadership-growth.md](references/ai-collaboration-leadership-growth.md)。
