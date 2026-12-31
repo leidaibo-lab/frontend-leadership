@@ -42,6 +42,10 @@
 
 年度汇报使用[业务产出与基础建设](../../outputs/2026-frontend-team-achievements.md)。核对项目状态见[团队背景](frontend-leadership/frontend-leader/references/team-scaling-context.md)，复核评优数字见[内部价值证据](frontend-leadership/frontend-leader/references/2026-value-evidence.md)。
 
+### 团队阶段性收尾
+
+年末或项目交付后，参考[收尾方法](frontend-leadership/frontend-leader/references/management-thinking.md#团队阶段性收尾与文化建设)、[2026 年末案例](frontend-leadership/frontend-leader/references/personal-management-timeline.md#2026年12月31日前端团队年末收尾)和[个人成长与团队建设](frontend-leadership/frontend-leader/references/team-and-personal-value.md#个人成长与团队建设)。
+
 ### 团队与个人价值
 
 [AI 参与研发时的团队与个人价值](frontend-leadership/frontend-leader/references/team-and-personal-value.md)：围绕业务、体验、工程效率和质量建立价值证据，规划不同角色的责任机会、AI 效果验证和季度实践；方案与效果需结合实际验证。
