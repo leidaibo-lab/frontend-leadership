@@ -38,6 +38,10 @@
 
 [AI 转型下的前端团队](frontend-leadership/frontend-leader/references/ai-team-transition.md) 配有三阶段示意图，适用于讨论岗位变化、全栈试点与留守成员的实践机会。
 
+### 2026 年前端团队成果
+
+年度汇报使用[业务产出与基础建设](../../outputs/2026-frontend-team-achievements.md)。核对项目状态见[团队背景](frontend-leadership/frontend-leader/references/team-scaling-context.md)，复核评优数字见[内部价值证据](frontend-leadership/frontend-leader/references/2026-value-evidence.md)。
+
 ### 团队与个人价值
 
 [AI 参与研发时的团队与个人价值](frontend-leadership/frontend-leader/references/team-and-personal-value.md)：围绕业务、体验、工程效率和质量建立价值证据，规划不同角色的责任机会、AI 效果验证和季度实践；方案与效果需结合实际验证。

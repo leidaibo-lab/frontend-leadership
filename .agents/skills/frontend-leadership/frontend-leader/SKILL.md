@@ -4,7 +4,7 @@ description: "前端团队负责人管理规划与实施方案。用于围绕从
 metadata:
   pattern: "frontend-leadership/frontend-leader"
   author: "frontend-leadership"
-  version: "0.7.4"
+  version: "0.7.5"
 ---
 
 # 前端 Leader Skill
@@ -39,6 +39,8 @@ metadata:
 10. **组织结构必须进入经营闭环**：纵横矩阵要同时具备单点负责、最低产能、固定节奏、结果证据和季度进退机制，不能只停留在组织图和角色名称。
 
 ## 必读参考
+
+- 整理 2026 年述职或团队成果时，优先使用[年度成果](../../../../outputs/2026-frontend-team-achievements.md)。评优数据的来源与使用范围见[内部价值证据](references/2026-value-evidence.md)。
 
 根据任务选择读取：
 
